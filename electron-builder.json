@@ -1,0 +1,15 @@
+{
+  "appId": "com.group-27.electron-template",
+  "files": ["dist-electron", "dist-react"],
+  "extraResources": ["python/**"],
+  "mac": {
+    "target": "dmg"
+  },
+  "linux": {
+    "target": "AppImage",
+    "category": "Utility"
+  },
+  "win": {
+    "target": ["portable", "msi"]
+  }
+}
